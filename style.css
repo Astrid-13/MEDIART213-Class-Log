@@ -473,8 +473,9 @@ button { font: inherit; }
     max-width: 100%;
 }
 
-/* Make the Week 4 assignment note visibly bold */
-.week-four .body-copy strong {
+/* Keep emphasis visible in the handwritten body font. */
+.week-four .body-copy strong,
+.weeks-six-seven .stage-block .body-copy strong {
     font-weight: 900;
     -webkit-text-stroke: 0.3px currentColor;
 }
